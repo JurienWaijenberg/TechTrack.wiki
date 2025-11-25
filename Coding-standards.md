@@ -82,23 +82,23 @@ Logica voor grafieken en berekeningen staat los in lib/utils/chart.ts, zodat com
 
 ## State & Effects
 
--- $state() voor lokale state
--- $derived() om data om te zetten voor grafieken
--- $effect() voor API-calls en reacties op state-wijzigingen
+- $state() voor lokale state
+- $derived() om data om te zetten voor grafieken
+- $effect() voor API-calls en reacties op state-wijzigingen
 
 Naamgeving
 
--- Variabelen & functies → camelCase
--- Types & componenten → PascalCase
--- Constantes → UPPER_SNAKE_CASE
+- Variabelen & functies → camelCase
+- Types & componenten → PascalCase
+- Constantes → UPPER_SNAKE_CASE
 
 ### Code-stijl
 
--- 4 spaties indentatie
--- Geen trailing whitespace
--- Logische lege regels tussen secties
--- Max ~100 karakters per regel
--- Altijd puntkomma’s
+- 4 spaties indentatie
+- Geen trailing whitespace
+- Logische lege regels tussen secties
+- Max ~100 karakters per regel
+- Altijd puntkomma’s
 
 ## Foutafhandeling
 
