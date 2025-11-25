@@ -104,3 +104,6 @@ Naamgeving
 
 API-fouten worden netjes opgevangen en gelogd. Waar nodig werk ik met fallback-waardes om crashes te voorkomen.
 
+## Bronnen project
+
+De afbeeldingen die gebruikt zijn voor dit project/wiki zijn of eigen foto's, foto's uit de API of foto's van de website van [Redbull.com](https://www.redbull.com/nl-nl/athlete/max-verstappen-bio).
