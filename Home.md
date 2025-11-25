@@ -1,1 +1,4 @@
-Welcome to the TechTrack wiki!
+![Cover](https://github.com/JurienWaijenberg/TechTrack/blob/main/src/lib/assets/wiki/cover.jpg?raw=true "Cover")
+
+
+Dit project is een datavisualisatie rondom het huidige Formule 1-seizoen, waarbij ik met behulp van de OpenF1-API inzicht geef in de prestaties en ontwikkelingen van coureurs gedurende het jaar. De focus ligt op de comeback van Max Verstappen in de laatste races en hoe de onderlinge verschillen race na race veranderen. Door alle sessie- en resultaatdata automatisch op te halen en te verwerken, ontstaat een dynamische visualisatie die direct meebeweegt met nieuwe races. Het project combineert Svelte 5, D3.js en een efficiënte API-structuur om grote hoeveelheden F1-data inzichtelijk en toegankelijk te maken.
